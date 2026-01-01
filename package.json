@@ -17,8 +17,8 @@
   },
   "homepage": "https://github.com/stressGC/NBA-players-ChatBot#readme",
   "dependencies": {
-    "body-parser": "^1.18.2",
-    "express": "^4.16.3",
+    "body-parser": "^1.20.4",
+    "express": "^4.22.1",
     "fs": "0.0.1-security"
   }
 }
